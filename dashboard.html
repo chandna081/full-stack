@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | Job Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Job Portal</h1>
+    <div>
+        <a href="/jobs">Jobs</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<div class="container dashboard">
+    <div class="sidebar">
+        <h3>Hello, {{ user[1] }}</h3><br>
+        <a href="/jobs">Browse Jobs</a>
+        {% if user[4] == "admin" %}
+            <a href="/post_job">Post Job</a>
+        {% endif %}
+    </div>
+
+    <div class="main">
+        <h2>Dashboard</h2>
+        <p>Welcome to the Job Portal system.</p>
+    </div>
+</div>
+
+</body>
+</html>

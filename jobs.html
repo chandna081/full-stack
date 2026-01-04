@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jobs | Job Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Job Portal</h1>
+    <div>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="main">
+        <h2>Available Jobs</h2>
+        <br>
+
+        {% for job in jobs %}
+        <div class="job-card">
+            <div class="job-title">{{ job[1] }}</div>
+            <div class="job-company">{{ job[2] }}</div>
+            <div class="job-location">{{ job[3] }}</div>
+
+            {% if job[4] %}
+            <a href="{{ job[4] }}" target="_blank" class="apply-btn">
+                Apply Now
+            </a>
+            {% endif %}
+        </div>
+        {% endfor %}
+
+    </div>
+</div>
+
+</body>
+</html>

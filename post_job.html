@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Job Portal</h1>
+</div>
+
+<div class="container">
+    <div class="main">
+        <h2>Post a Job</h2><br>
+        <form method="post">
+           <input name="title" placeholder="Job Title" required>
+           <input name="company" placeholder="Company Name" required>
+           <input name="location" placeholder="Location" required>
+          <input name="apply_link" placeholder="Apply Link (https://...)" required>
+          <button>Post Job</button>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
